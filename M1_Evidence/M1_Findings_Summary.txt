@@ -1,0 +1,47 @@
+MEDIROZA GENERAL HOSPITAL
+WEEK 4 - MILESTONE 1
+INITIAL RECONNAISSANCE SUMMARY
+
+TARGET:
+https://medirozahospital.com
+
+DNS:
+IP Address: 199.188.201.16
+
+WEB SERVER:
+LiteSpeed
+
+APPLICATION:
+PHP 8.2.36 (disclosed)
+
+IDENTIFIED PUBLIC ENDPOINTS:
+1. /staff/login.php
+2. /patient/login.php
+3. /about.html
+4. /doctors.html
+5. /contact.html
+
+OBSERVATIONS:
+1. Website responds successfully.
+2. PHP version information is disclosed.
+3. Patient login issues a PHP session cookie.
+4. Secure cookie attribute was observed.
+5. Public pages disclose basic HTTP metadata.
+
+CONFIRMED VULNERABILITIES:
+None established during reconnaissance.
+
+TESTING LIMITATIONS:
+No instructor-provided test credentials,
+synthetic PDF reports or dedicated lab
+environment were available.
+
+M1 STATUS:
+Reconnaissance completed.
+Restricted access not demonstrated.
+Three PDF reports not retrieved.
+
+CONCLUSION:
+Further authorised lab resources are required
+to complete the exploitation deliverable.
+

@@ -1,0 +1,11 @@
+PDF version 1.4
+Security Handler: Standard
+V: 2
+R: 3
+P: -4
+Length: 128
+Encrypted Metadata: True
+FileID: a7ca99172102f72b87c2b1d7181beb13
+U: 4eb91969e0d1bfedff6ade8df5d8330b0021446990b9e4114071a4d9104984c1
+O: f703ced3aa3dcecdb08a7f57047743711a6c3342e47edd6e28ab2cac1b9650c9
+found user-password: 'TrainingPass01'

@@ -1,0 +1,57 @@
+MEDIROZA GENERAL HOSPITAL
+WEEK 4 - MILESTONE 3
+INITIAL FINDINGS REPORT
+
+1. STAFF SALARY INFORMATION
+
+No verified staff salary records were identified
+in the collected M1 evidence.
+
+The public reconnaissance identified a staff login
+endpoint, but access to internal staff information
+was not demonstrated.
+
+Status: NOT VERIFIED
+
+2. SHAREHOLDER INFORMATION
+
+No verified shareholder records were identified
+in the collected M1 evidence.
+
+No internal financial documents or shareholder
+registers were supplied.
+
+Status: NOT VERIFIED
+
+3. SUPPORTING EVIDENCE
+
+M1_Findings_Summary.txt
+Recon_Notes.txt
+Public_Entry_Points.txt
+Testing_Limitations.txt
+
+4. SECURITY OBSERVATIONS
+
+The website disclosed PHP version information.
+The patient login issued a PHP session cookie.
+The Secure cookie attribute was observed.
+
+These observations are informational and do not
+establish access to confidential information.
+
+5. LIMITATIONS
+
+No authorised internal database credentials
+were provided.
+No internal financial records were supplied.
+No confidential staff or shareholder information
+was accessed.
+
+6. CONCLUSION
+
+The M3 objectives remain incomplete.
+No verified salary or shareholder information
+was obtained during the documented assessment.
+
+Additional authorised test resources and evidence
+are required to complete the original objectives.

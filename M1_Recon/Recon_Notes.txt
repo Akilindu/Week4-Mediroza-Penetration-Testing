@@ -1,0 +1,20 @@
+MEDIROZA GENERAL HOSPITAL
+WEEK 4 – MILESTONE 1
+
+TARGET:
+https://medirozahospital.com
+
+DNS:
+IP Address: 199.188.201.16
+
+HTTP RESPONSE:
+Status: HTTP/2 200
+Server: LiteSpeed
+Content-Type: text/html
+Content-Length: 5445
+
+INITIAL OBSERVATION:
+The website is reachable and returns a successful HTTP response.
+LiteSpeed is identified in the response headers.
+
+No confirmed vulnerability established at this stage.

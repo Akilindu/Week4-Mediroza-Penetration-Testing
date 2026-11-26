@@ -1,0 +1,35 @@
+MEDIROZA GENERAL HOSPITAL
+M1 - ABOUT PAGE INSPECTION
+
+URL:
+/about.html
+
+HTTP STATUS:
+HTTP/2 200
+
+SERVER:
+LiteSpeed
+
+CONTENT TYPE:
+text/html
+
+LAST MODIFIED:
+Fri, 04 Sep 2026 02:04:18 GMT
+
+CONTENT LENGTH:
+2992 bytes
+
+ACCEPT-RANGES:
+bytes
+
+OBSERVATION:
+The public About page responds successfully.
+The response identifies the web server and provides
+basic file metadata through HTTP headers.
+
+RISK:
+Informational observation.
+No vulnerability is confirmed by these headers alone.
+
+EVIDENCE:
+About_Page_Headers.txt

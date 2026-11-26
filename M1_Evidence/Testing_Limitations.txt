@@ -1,0 +1,23 @@
+MEDIROZA GENERAL HOSPITAL
+WEEK 4 - TESTING LIMITATIONS
+
+The materials supplied for this exercise consisted of
+the assignment instructions and the target website URL.
+
+No separate lab environment, test credentials,
+sample encrypted PDF reports, or synthetic employee
+and shareholder records were provided.
+
+Public-facing reconnaissance was conducted and
+the observations were saved in the M1 evidence folder.
+
+Restricted access was not demonstrated.
+No confidential patient or employee information
+was accessed, retrieved, or extracted.
+
+Further testing of M1, M2 and M3 requires an
+instructor-provided authorised test environment
+and synthetic test data.
+
+STATUS:
+Additional authorised resources required.

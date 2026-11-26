@@ -1,0 +1,29 @@
+MEDIROZA GENERAL HOSPITAL
+MILESTONE 3 - EVIDENCE INDEX
+Date: 26 November 2026
+
+1. RECONNAISSANCE EVIDENCE
+Source: M1_Recon/Recon_Notes.txt
+Purpose: Records DNS and HTTP reconnaissance.
+
+2. M1 FINDINGS
+Source: M1_Evidence/M1_Findings_Summary.txt
+Purpose: Records identified public endpoints and observations.
+
+3. TESTING LIMITATIONS
+Source: M1_Evidence/Testing_Limitations.txt
+Purpose: Records missing credentials and lab resources.
+
+4. M3 FINDINGS
+Source: M3_Analysis/M3_Findings.txt
+Purpose: Documents the status of salary and shareholder objectives.
+
+5. RESULTS
+Staff salary information: Not verified.
+Shareholder information: Not verified.
+Confidential records accessed: None.
+
+CONCLUSION
+The available evidence does not establish access to
+internal staff or shareholder information.
+M3 objectives remain incomplete.

@@ -1,0 +1,12 @@
+HTTP/2 200 
+x-powered-by: PHP/8.2.36
+set-cookie: PHPSESSID=f707pk9thqv4p21b2dcbmm749t; path=/; secure
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+content-type: text/html; charset=UTF-8
+content-length: 2226
+date: Wed, 25 Nov 2026 07:11:02 GMT
+server: LiteSpeed
+x-turbo-charged-by: LiteSpeed
+

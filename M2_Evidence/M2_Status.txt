@@ -1,0 +1,28 @@
+MEDIROZA GENERAL HOSPITAL
+WEEK 4 - MILESTONE 2
+PDF ENCRYPTION ANALYSIS
+
+OBJECTIVE:
+Analyse and recover the contents of all
+three encrypted PDF reports.
+
+PDF DIRECTORY:
+~/Week4_Mediroza/M2_PDFs/
+
+INITIAL INSPECTION:
+No PDF files were available.
+
+EVIDENCE DIRECTORY:
+M2_Evidence
+
+STATUS:
+Pending instructor-provided PDF files.
+
+LIMITATION:
+Password analysis and recovery cannot proceed
+without the three authorised training PDFs.
+
+NEXT ACTION:
+Obtain the three synthetic encrypted PDF
+reports from the instructor.
+

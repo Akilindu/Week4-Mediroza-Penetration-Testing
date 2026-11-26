@@ -1,0 +1,8 @@
+Server:		192.168.0.1
+Address:	192.168.0.1#53
+
+Non-authoritative answer:
+Name:	medirozahospital.com
+Address: 199.188.201.16
+;; communications error to 192.168.0.1#53: timed out
+

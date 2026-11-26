@@ -1,0 +1,32 @@
+MEDIROZA GENERAL HOSPITAL
+M1 - STAFF LOGIN INSPECTION
+
+URL:
+/staff/login.php
+
+HTTP STATUS:
+HTTP/2 200
+
+SERVER:
+LiteSpeed
+
+APPLICATION:
+PHP
+
+VERSION DISCLOSURE:
+PHP/8.2.36
+
+CONTENT TYPE:
+text/html; charset=UTF-8
+
+OBSERVATION:
+The staff login endpoint responds successfully.
+The X-Powered-By response header discloses PHP/8.2.36.
+
+RISK:
+Informational observation.
+Further assessment is required to determine whether
+the disclosed version presents an exploitable weakness.
+
+EVIDENCE:
+Staff_Login_Headers.txt

@@ -1,0 +1,31 @@
+MEDIROZA GENERAL HOSPITAL
+WEEK 4 - M1 RECONNAISSANCE
+
+SOURCE:
+Public homepage HTML
+
+FINDINGS:
+
+1. Staff Login
+   Path: /staff/login.php
+
+2. Patient Portal
+   Path: /patient/login.php
+
+3. Other public pages:
+   /about.html
+   /doctors.html
+   /contact.html
+
+4. Stylesheet:
+   /styles.css
+
+OBSERVATION:
+The homepage publicly advertises staff and patient
+authentication entry points.
+
+These are identified routes, not confirmed vulnerabilities.
+Further authorised assessment is required.
+
+EVIDENCE SOURCE:
+homepage.html

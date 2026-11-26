@@ -1,0 +1,38 @@
+MILESTONE 2 - PROGRESS REPORT
+Project: Mediroza Hospital Penetration Testing
+Date: 26 November 2026
+
+1. SYNTHETIC PDF PREPARATION
+Three synthetic training PDFs were generated using Python ReportLab.
+
+2. ENCRYPTION ANALYSIS
+All three synthetic PDFs were encrypted using qpdf with AES-256.
+Encryption was verified using pdfinfo.
+
+3. TOOL COMPATIBILITY
+PDFcrack returned:
+"The specific version is not supported (Standard - 6)"
+
+The limitation relates to the AES-256 revision 6 encryption format.
+
+4. CONTROLLED RECOVERY EXERCISE
+A separate synthetic PDF copy was encrypted using RC4-128.
+PDFcrack successfully recovered the training password:
+TrainingPass01
+
+5. EVIDENCE
+Report_01_Recovery.txt
+training_wordlist.txt
+Three original synthetic PDFs
+Three AES-256 encrypted PDFs
+One RC4 encrypted training copy
+
+6. LIMITATIONS
+No actual Mediroza Hospital PDF reports were supplied.
+No hospital patient records or confidential documents were accessed.
+The recovery exercise used synthetic training material only.
+
+7. CONCLUSION
+The PDF encryption and password recovery workflow was demonstrated
+in a controlled local training environment. The actual M2 hospital
+document recovery objective remains unverified and incomplete.

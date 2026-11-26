@@ -1,0 +1,37 @@
+MEDIROZA GENERAL HOSPITAL
+M1 - PATIENT LOGIN INSPECTION
+
+URL:
+/patient/login.php
+
+HTTP STATUS:
+HTTP/2 200
+
+SERVER:
+LiteSpeed
+
+APPLICATION:
+PHP
+
+VERSION DISCLOSURE:
+PHP/8.2.36
+
+SESSION:
+A PHP session cookie is issued.
+The Secure attribute is present.
+
+CACHE CONTROL:
+no-store, no-cache, must-revalidate
+
+OBSERVATION:
+The patient login endpoint responds successfully.
+The response discloses the PHP version and issues
+a session cookie with the Secure attribute.
+
+RISK:
+Informational observation.
+These response headers alone do not establish
+an exploitable vulnerability.
+
+EVIDENCE:
+Patient_Login_Headers.txt

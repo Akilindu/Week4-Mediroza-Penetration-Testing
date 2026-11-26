@@ -1,0 +1,25 @@
+MILESTONE 3 - STATUS REPORT
+Project: Mediroza Hospital Penetration Testing
+Date: 26 November 2026
+
+OBJECTIVES
+1. Review publicly available staff salary information.
+2. Review publicly available shareholder information.
+3. Record findings and supporting evidence.
+
+CURRENT STATUS
+No verified staff salary records have been obtained.
+No verified shareholder records have been obtained.
+
+LIMITATIONS
+No authorised staff database access was supplied.
+No internal financial documents were supplied.
+No confidential hospital records were accessed.
+
+NEXT ACTION
+Review publicly available information within the
+defined project scope and document verified findings.
+
+CONCLUSION
+M3 investigation is pending. No confidential information
+has been accessed or verified.
